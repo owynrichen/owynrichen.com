@@ -1,5 +1,6 @@
 Title: Resume
 Date: 2024-12-11
+Modified: 2026-12-24
 Category: Resume
 Tags: Testing, Pelican
 Slug: resume
@@ -18,16 +19,24 @@ Status: published
 
 # EXPERIENCE DETAILS
 
-## Aster Insights
-### Advisor
-#### Jan 2025 - PRESENT
-Aster Insights curates petabytes of multi-modal oncology patient data between academic research institutions and pharma/biotech customers. It has recently merged with a partner (to be announced), the CEO asked that I provide part-time consulting support after the transition.
+## Expeditors
+### Vice President of Global Technology
+#### July 2025 - PRESENT
 
-### Chief Technology Officer
-#### May 2023 - PRESENT
+
+## Cloudflare
+### Director of Engineering
+#### February 2025 - July 2025
+
+Responsible for a newly formed vertical called Adoption, which owns Cloudflare's primary public web properties (www, blog, etc.), the management dashboard and the registrar product, serving millions of customers and ~20% of the internet.
+
+
+## Aster Insights
+### Chief Technology Officer & Advisor
+#### May 2023 - January 2025
 
 - Delivered AI strategy/roadmap, rolled out AI-powered data processing features and productivity tools for engineering and the business.
-- Engaged in M&A due diligence, managed strategic exit, facilitated merger with Zephyr AI, collaborated on transition plan for myself and the team(s).
+- Engaged in M&A due diligence, managed strategic exit, facilitated merger with partner company, collaborated on transition plan for myself and the team(s). Exited the role but am staying on in an advisory capacity.
 - Guided Product & Program Management, Engineering, IT, Security, Architecture functions, managing 50+ team members, supported $18m ARR.
 - Drove 2-year product/technology roadmap, partnering with the CEO and peers.
 - Led new products and data modalities for digital pathology imaging and RWD, adding $5M+ ARR.
@@ -36,7 +45,7 @@ Aster Insights curates petabytes of multi-modal oncology patient data between ac
 
 
 ### VP of Engineering
-#### September 2021 - May 2023
+#### October 2021 - May 2023
 
 - Rebuilt and matured remote engineering team from 4 to 31, managing a $7M budget for headcount, contractors, and cloud infrastructure.
 - Devised architectural strategy for Aster's oncology research systems, guiding technology choices, aligning with business partners and delivering it.
@@ -48,7 +57,7 @@ Aster Insights curates petabytes of multi-modal oncology patient data between ac
 
 ## Nike Inc.
 ### Sr. Director of Engineering - MarTech and DevEx
-#### June 2019 - September 2021
+#### June 2019 - October 2021
 
 - Commanded a global engineering/product organization (150+), with diverse disciplines (web, mobile, data, platform).
 - Directed a $36M budget, crafted technical vision/strategy, aligned with business stakeholders, VP, and CTO/CDIO.
@@ -69,8 +78,8 @@ Aster Insights curates petabytes of multi-modal oncology patient data between ac
 - Expanded the team from 90 to 120, optimizing hiring and reorganization for peak performance.
 - Drove the democratization of data, enhancing data access across the whole organization while exceeding GDPR, CCPA, and DPA standards, ensuring consumer privacy.
 
-### Director and Sr. Director of Engineering -  Nike Sport Mobile and Platform
-#### December 2013 - September 2017
+### Sr. Director of Engineering - Nike Sport Mobile and Platform
+#### February 2016 - September 2017
 
 - Expanded a team from 2 to 45 engineers, transforming leaders into managers and recruiting top talent.
 - Pioneered DevOps practices at Nike, implementing continuous delivery, infrastructure automation on AWS, observability, code/design reviews, agile (Kanban/Scrum), and collaboration.
@@ -78,9 +87,14 @@ Aster Insights curates petabytes of multi-modal oncology patient data between ac
 - Spearheaded mobile engineering and activity platform teams, driving Nike Run Club, Nike Training Club, and supporting platforms, managing terabytes of consumer activity data for millions.
 - Presented at AWS re:Invent on behalf of Nike to hundreds of developers.
 
+### Director of Engineering - Nike+
+#### December 2013 - September 2017
+
+Responsible for the Nike+ Web experience and a large portion of the next generation platform for quantified self data collection and gamification.
+
 
 ## Whitepages Inc./Hiya
-### Engineering Manager, Mobile
+### Development Manager, Mobile
 #### April 2011 - December 2013
 
 - Expanded Whitepages mobile engineering responsibility, launching four core iOS/Android apps and platforms in a hybrid AWS/Data Center environment.
@@ -93,7 +107,7 @@ Aster Insights curates petabytes of multi-modal oncology patient data between ac
 
 ## MySpace Inc.
 ### Development Manager, Architect, Lead Engineer
-#### August 2006 - April 2011
+#### August 2006 - May 2011
 
 - Built and grew MySpace’s first satellite office in Seattle from 0 to 80 engineers, recruiting and interviewing, providing technical training, and ship major projects.
 - Ran the MySpace Mail team, managing 10 engineers rebuilding the platform to scale to support 70mm emails a day and bring in $40m in revenue.
@@ -102,12 +116,18 @@ Aster Insights curates petabytes of multi-modal oncology patient data between ac
 
 
 ## Vulcan Inc.
-#### Software Engineer
-February 2002 - August 2006
+### Web Developer
+#### February 2002 - August 2006
 
 - Developed UI software that was used in the film Hard Candy (credited).
 - Developed a news aggregator before RSS and built Vulcan’s corporate intranet.
 - Built UI for conference room touch panels.
+
+# EDUCATION
+
+## Art Institute of Seattle
+### AAA, Commercial Art with a focus in Multimedia/Web Design
+#### 1999 - 2001
 
 # PATENTS
 * Athletic Data Aggregation for Online Communities - patent number:10709955
