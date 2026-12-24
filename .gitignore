@@ -15,7 +15,6 @@ htmlcov
 venv
 samples/output
 *.pem
-*.lock
 .pdm-python
 .vale
 .venv
@@ -32,7 +31,6 @@ output/
 __pycache__
 
 node_modules/
-package-lock.json
 
 .wrangler/
 

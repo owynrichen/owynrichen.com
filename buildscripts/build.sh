@@ -7,7 +7,7 @@ cd ../
 
 # install node packages and run esbuild
 
-npm install
+npm ci
 npm run bundle
 
 # Install uv
@@ -19,7 +19,7 @@ fi
 
 uv --version
 
-uv sync
+uv sync --locked
 
 uv run pelican content -t ./theme
 
