@@ -1,6 +1,8 @@
 #!/bin/bash
 set -e
 
+export NODE_VERSION=
+
 cd ../
 
 # install node packages and run esbuild
@@ -8,14 +10,17 @@ cd ../
 npm install
 npm run bundle
 
-# Install poetry
+# Install uv
 
-curl -sSL https://install.python-poetry.org | python3 -
+if ! command -v uv >/dev/null 2>&1; then
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  export PATH="$HOME/.local/bin:$PATH"
+fi
 
-poetry --version
+uv --version
 
-poetry install
+uv sync
 
-poetry run pelican content -t ./theme
+uv run pelican content -t ./theme
 
 cp -r output buildscripts/

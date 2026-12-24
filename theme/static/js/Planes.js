@@ -239,11 +239,11 @@ class PlaneN563VW extends Plane {
 
 class PlaneN563VWGrounded extends PlaneN563VW {
     constructor() {
-        const khio = { "lat": 45.5348093, "lon": -122.9498132 }
+        const krnt = { "lat": 47.4930556, "lon": -122.2158333 }
         const n563vw_grounded = {
             "tail" : "N563VW",
-            "lat" : khio["lat"],
-            "lon" : khio["lon"],
+            "lat" : krnt["lat"],
+            "lon" : krnt["lon"],
             "alt" : 250,
             "vel" : 0,
             "track" : 180,

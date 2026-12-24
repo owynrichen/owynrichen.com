@@ -315,7 +315,7 @@ a *much* lower-poly mesh. [lowpoly_plane.blend](https://github.com/owynrichen/ow
 
 This is my plane. I wanted to highlight it specially when it was flying and have it show up
 even on the ground. To encapsulate all of these things I have a [custom set of classes](https://github.com/owynrichen/owynrichen.com/blob/main/theme/static/js/Planes.js#L224) that inherit from
-Plane and change the Material/Scale and store KHIO's lat/long if it's not in the list (meaning not in the
+Plane and change the Material/Scale and store KRNT's lat/long (it moved from KHIO) if it's not in the list (meaning not in the
 air) or filtered because it's on the ground.
 
 ```javascript
@@ -337,11 +337,11 @@ class PlaneN563VW extends Plane {
 
 class PlaneN563VWGrounded extends PlaneN563VW {
     constructor() {
-        const khio = { "lat": 45.5348093, "lon": -122.9498132 }
+        const krnt = { "lat": 47.4930556, "lon": -122.2158333 }
         const n563vw_grounded = {
             "tail" : "N563VW",
-            "lat" : khio["lat"],
-            "lon" : khio["lon"],
+            "lat" : krnt["lat"],
+            "lon" : krnt["lon"],
             "alt" : 250,
             "vel" : 0,
             "track" : 180,

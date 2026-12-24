@@ -3,15 +3,15 @@ Test repo for owynrichen.com
 
 # Building the Website
 
-This website uses Poetry for dependency management and Pelican to generate a static site.
+This website uses [uv](https://docs.astral.sh/uv/) for Python dependency management and Pelican to generate a static site.
 
-Here's how to install poetry:
-https://python-poetry.org/docs/#installing-with-the-official-installer
+Here's how to install uv:
+https://docs.astral.sh/uv/getting-started/installation/
 
 Here's how to install the application dependencies:
 
 ```bash
-poetry install
+uv sync
 ```
 
 Here's how to build the website with the bundling and appropriate theme:
@@ -22,7 +22,7 @@ cd buildscripts
 
 Here's how to run a local version of a server that will autoreload:
 ```bash
-poetry run pelican --autoreload --listen -t ./theme/
+uv run pelican --autoreload --listen -t ./theme/
 ```
 
 ## Optimizing SVGs
